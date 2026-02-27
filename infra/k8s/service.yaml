@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: energetic-stonebraker-f67d84bc34-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: energetic-stonebraker-f67d84bc34
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
